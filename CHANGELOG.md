@@ -1,5 +1,10 @@
 # Changelog
 
+## [v2.1] - 2026-12-14
+### New Features
+- Incorporated reviewer recommendations (e.g. figure layout and description of the processing workflow). 
+- Added data plausibility checks for Africa and China based on [Yahaya et al. (2024)](https://doi.org/10.1038/s41598-024-61035-0) and [Luo et al. (2022)](https://doi.org/10.1038/s41597-022-01204-w)
+
 ## [v2.0.0] - 2025-04-08
 ### New Features
 - **Merge PFA data with other land use types:**
