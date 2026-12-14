@@ -1,7 +1,9 @@
-# Country-specific calculation of potential forest area (PFA)
-
 ![img_toolbox_example.png](paper/img_1.png)
-
+# Country-specific calculation of potential forest area (PFA)
+![GitHub Release](https://img.shields.io/github/v/release/TI-Forest-Sector-Modelling/PFA)
+[![License](https://img.shields.io/github/license/TI-Forest-Sector-Modelling/TiMBA?style=flat)](https://github.com/TI-Forest-Sector-Modelling/PFA/blob/main/COPYING)
+[![SoftwareX Publication](https://img.shields.io/badge/Journal-SoftwareX-green)](https://www.sciencedirect.com/science/article/pii/S2352711026008149)
+[![Zenodo Publication](https://img.shields.io/badge/Archive-Zenodo-yellow)](https://doi.org/10.5281/zenodo.15182626)
 ------------
 
 - [Cite the PFA project](#cite-the-pfa-project)

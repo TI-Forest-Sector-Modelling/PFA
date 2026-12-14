@@ -1,10 +1,15 @@
 # Changelog
 
+## [v2.1] - 2026-12-14
+### New Features
+- Incorporated reviewer recommendations (e.g. figure layout and description of the processing workflow). 
+- Added data plausibility checks for Africa and China based on [Yahaya et al. (2024)](https://doi.org/10.1038/s41598-024-61035-0) and [Luo et al. (2022)](https://doi.org/10.1038/s41597-022-01204-w)
+
 ## [v2.0.0] - 2025-04-08
 ### New Features
 - **Merge PFA data with other land use types:**
   - Spatial data from Bonannella et al. (2023) are merged with urban and agricultural land use data from HILDA+ (Winkler et al., 2021).
-  - Windowing and downscaling approaches are used to reduce computational load.
+  - Approches of windowing for the spatial overlay steps and downscaling for visualization of output figures are used to reduce computational load of the project
 - **Toolbox:**
   - Extended toolbox to process merged forest, agricultural, and urban land use data.
 - **OS compatibility:**
